@@ -48,7 +48,7 @@ Compared with the five short sentences used by datasets such as RSITMD, RS-Ship-
 
 This dataset has been released on Baidu Netdisk (百度网盘):
 
-**Link 1**: [https://pan.baidu.com/s/1UgNPCEt2K6zxQKjDFq1Emw?pwd=km9g](https://pan.baidu.com/s/14APYQv5TBpYtNXJXsK1aiA?pwd=mqks)  **PWD**: `mqks`
+**Link 1**: [百度网盘链接](https://pan.baidu.com/s/14APYQv5TBpYtNXJXsK1aiA?pwd=mqks)  
 
 > Notes:
 > - The bounding-box annotation file `RS-Ship-VLD-12000.json` is released together with this GitHub repository;
